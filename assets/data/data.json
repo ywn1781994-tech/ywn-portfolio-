@@ -22,7 +22,44 @@
       "satisfaction": "98%"
     }
   },
-  "skills": [],
+  "skills": [
+    {
+      "titleEn": "System & Hardware Engineering",
+      "titleMy": "",
+      "descEn": "Strong hands-on capability in physical infrastructure integration, out-of-band BMC/IPMI telemetry, RAID/storage configuration, and staged firmware lifecycle management. Experienced in diagnosing ECC memory faults, PCIe/I/O bottlenecks, and thermal/power throttling through log correlation and stress testing under production workloads.",
+      "descMy": ""
+    },
+    {
+      "titleEn": "Network Engineering & Operations",
+      "titleMy": "",
+      "descEn": "Strong hands-on capability in L2/L3 routing and switching (BGP, OSPF, VLAN/VXLAN), firewall ACL/security policy enforcement, QoS tuning, and redundant WAN/VPN failover. Experienced in packet-level diagnostics, flow/SNMP telemetry analysis, and staged network change management to minimize latency and production downtime.",
+      "descMy": ""
+    },
+    {
+      "titleEn": "ELV Installation",
+      "titleMy": "",
+      "descEn": "Strong hands-on capability in conduit/cable tray pathway routing, copper and fiber optic termination, rack dressing, PoE/DC power budgeting, and multi-system ELV integration (CCTV, biometrics, PA/intercom, BMS sensors). Experienced in Fluke/continuity certification testing, optical loss verification, cable labeling, and delivering complete as-built documentation prior to handover.",
+      "descMy": ""
+    },
+    {
+      "titleEn": "Virtualization Technology",
+      "titleMy": "",
+      "descEn": "Strong hands-on capability in deploying and managing hypervisor platforms (e.g., Proxmox, VMware ESXi, Hyper-V), vCPU/NUMA alignment, memory overcommit tuning, High Availability (HA) clustering, and PCIe/SR-IOV passthrough. Experienced in virtualized storage/networking (vSwitches, VLAN/overlay networks), thin provisioning, snapshot/DR orchestration, and preventing noisy-neighbor bottlenecks in multi-tenant environments.",
+      "descMy": ""
+    },
+    {
+      "titleEn": "Virus Solution (Malware & Endpoint Protection Solution)",
+      "titleMy": "",
+      "descEn": "Strong hands-on capability in multi-layered endpoint defense across workstations, servers, and hybrid networks. Experienced in centralized console management, real-time heuristic and behavioral threat detection, automated quarantine and network isolation workflows, root-cause threat log analysis, and maintaining patch and signature compliance under production workloads.",
+      "descMy": ""
+    },
+    {
+      "titleEn": "AI Integration & Automation",
+      "titleMy": "",
+      "descEn": "Strong hands-on capability in deploying AI-powered workflows, chatbots, document processing pipelines, and Retrieval-Augmented Generation (RAG) knowledge bases. Experienced in prompt engineering, secure API/webhook orchestration, data privacy and access-control guardrails, output accuracy evaluation (hallucination mitigation), and human-in-the-loop monitoring across production environments.",
+      "descMy": ""
+    }
+  ],
   "projects": [],
   "experience": [],
   "certificates": [

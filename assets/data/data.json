@@ -45,6 +45,86 @@
       "credentialUrl": "",
       "imageUrl": "",
       "imagePath": ""
+    },
+    {
+      "nameEn": "Diploma in Network Communication",
+      "nameMy": "",
+      "issuerEn": "Yangon University of Distance Education",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Diploma in ICT",
+      "nameMy": "",
+      "issuerEn": "City & Guilds UK",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Diploma in Digital Marketing",
+      "nameMy": "",
+      "issuerEn": "National Centre for Financial Education UK",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Certified Network Security Specialist",
+      "nameMy": "",
+      "issuerEn": "International CyberSecurity Institute UK",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Certified Ethical Hacking Essentials",
+      "nameMy": "",
+      "issuerEn": "EC-Council UK",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Certified Security Associate",
+      "nameMy": "",
+      "issuerEn": "HIKVISION",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Certified Engineer Senior",
+      "nameMy": "",
+      "issuerEn": "RUIJIE",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Certified Trainer",
+      "nameMy": "",
+      "issuerEn": "City & Guilds UK",
+      "issuerMy": "",
+      "year": "",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
     }
   ],
   "adminPin": "178199"

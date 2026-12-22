@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="navy">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ye Win Naing — CV & Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css?v=12" />
+</head>
+<body id="top">
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="#top" class="brand" id="brandLogo">
+                <span class="brand-badge" id="navBadge">YW</span>
+                <span id="navName">Ye Win Naing</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#about" data-i18n="navAbout">About myself</a>
+                <a href="#skills" data-i18n="navSkills">Know how</a>
+                <a href="#projects" data-i18n="navProjects">Projects</a>
+                <a href="#experience" data-i18n="navExperience">Experience</a>
+                <a href="#certificates" data-i18n="navCertificates">Certificates</a>
+                <a href="#contact" data-i18n="navContact">Contact</a>
+            </nav>
+
+            <div class="nav-controls">
+                <div class="pill-group" role="group" aria-label="Language">
+                    <button class="pill-btn active" data-lang-btn="en" type="button">EN</button>
+                    <button class="pill-btn" data-lang-btn="my" type="button">မြန်မာ</button>
+                </div>
+                <button class="ed-btn ed-btn-primary admin-only" id="openEditorBtn" type="button">Edit</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" id="about">
+            <div>
+                <div class="badge" id="heroBadge">Ready for selected projects</div>
+                <h1 id="heroTitle">IT Solutions <span>&amp;</span> Training Center</h1>
+                <p id="heroBio">I am a Senior Product Designer and Creative Strategist transforming complex ideas into fast web experiences and clear brand systems.</p>
+                <div class="cta-row">
+                    <a href="#projects" class="btn btn-primary" data-i18n="viewProjects">View projects</a>
+                    <button class="btn btn-ghost" id="printCvBtn" type="button" data-i18n="printCv">Print / Save CV</button>
+                    <button class="btn btn-ghost" id="copyEmailBtn" type="button" data-i18n="copyEmail">Copy Email</button>
+                </div>
+            </div>
+
+            <aside class="profile-card">
+                <div class="profile-top">
+                    <img id="profileAvatarImg" class="avatar" alt="Profile avatar" style="display:none;" />
+                    <div id="profileAvatarFallback" class="avatar">YW</div>
+                    <div>
+                        <div style="font-weight:700;font-size:1.15rem;" id="cardName">Ye Win Naing</div>
+                        <div class="muted" id="cardRole">Brand &amp; Digital Strategist</div>
+                        <div class="muted" style="font-size:0.82rem;" id="cardLocation">Yangon, Myanmar</div>
+                    </div>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-num" id="statYears">10+</div>
+                        <div class="stat-label" id="statYearsLabel">Years</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num" id="statProjects">20+</div>
+                        <div class="stat-label" id="statProjectsLabel">Projects</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num" id="statSatisfaction">98%</div>
+                        <div class="stat-label" id="statSatisfactionLabel">Satisfaction</div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section id="skills">
+            <div class="section-head">
+                <h2 data-i18n="skillsHeading">Know How &amp; Expertise</h2>
+            </div>
+            <div class="grid-3" id="skillsGrid"></div>
+        </section>
+
+        <section id="projects">
+            <div class="section-head">
+                <h2 data-i18n="projectsHeading">Selected Projects</h2>
+                <div class="filter-row" id="projectFilters"></div>
+            </div>
+            <div class="grid-3" id="projectsGrid"></div>
+        </section>
+
+        <section id="experience">
+            <div class="section-head">
+                <h2 data-i18n="experienceHeading">Experience &amp; Education</h2>
+            </div>
+            <div class="timeline" id="experienceList"></div>
+        </section>
+
+        <section id="certificates">
+            <div class="section-head">
+                <h2 data-i18n="certificatesHeading">Certificates</h2>
+            </div>
+            <div class="grid-3" id="certificatesGrid"></div>
+        </section>
+
+        <section id="contact">
+            <div class="section-head">
+                <h2 data-i18n="contactHeading">Get in Touch</h2>
+            </div>
+            <div class="contact-box">
+                <div>
+                    <h3 style="margin-top:0;" data-i18n="contactSub">Let's build something meaningful</h3>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <span>Email: <a id="contactEmailLink" href="mailto:hello@yewinnaing.dev">hello@yewinnaing.dev</a></span>
+                            <button class="mini-copy" type="button" data-copy-target="email">Copy</button>
+                        </div>
+                        <div class="contact-item">
+                            <span>Phone: <a id="contactPhoneLink" href="tel:+959000000000">+95 9 000 000 000</a></span>
+                            <button class="mini-copy" type="button" data-copy-target="phone">Copy</button>
+                        </div>
+                        <div class="contact-item">
+                            <span>Viber: <a id="contactViberLink" href="viber://chat?number=%2B959000000000">+95 9 000 000 000</a></span>
+                            <button class="mini-copy" type="button" data-copy-target="viber">Copy</button>
+                        </div>
+                    </div>
+                    <p class="muted" id="footerNote">Crafted with bilingual support and local-first editing.</p>
+                </div>
+                <form class="form-grid" id="contactForm">
+                    <input type="text" id="cName" placeholder="Your name" required />
+                    <input type="email" id="cEmail" placeholder="Your email" required />
+                    <textarea rows="3" id="cMessage" placeholder="Project details..." required></textarea>
+                    <button class="btn btn-primary" type="submit" data-i18n="sendMessage">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Modal -->
+    <div class="overlay" id="projectModal" aria-hidden="true">
+        <div class="modal-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+                <h3 id="modalTitle" style="margin:0;"></h3>
+                <button class="ed-btn ed-btn-ghost" id="closeModalBtn" type="button">✕</button>
+            </div>
+            <p class="muted" id="modalCategory"></p>
+            <p id="modalSummary"></p>
+            <p class="tag" id="modalOutcome"></p>
+        </div>
+    </div>
+
+    <!-- Certificate Image Viewer Modal -->
+    <div class="overlay" id="certModal" aria-hidden="true">
+        <div class="modal-card modal-card-wide">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+                <div>
+                    <h3 id="certModalTitle" style="margin:0;"></h3>
+                    <div class="muted" id="certModalMeta" style="font-size:0.84rem;"></div>
+                </div>
+                <button class="ed-btn ed-btn-ghost" id="closeCertModalBtn" type="button">✕</button>
+            </div>
+            <div class="cert-modal-img-wrap">
+                <img id="certModalImg" class="cert-modal-img" alt="Certificate preview" />
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin PIN Modal -->
+    <div class="overlay" id="pinModal" aria-hidden="true">
+        <div class="modal-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;">
+                <h3 style="margin:0;" id="pinModalTitle">Admin Access</h3>
+                <button type="button" class="ed-btn ed-btn-ghost" id="toggleChangePassBtn">Change Password</button>
+            </div>
+            <p class="muted" id="pinModalDesc">Enter your Admin PIN / Password to unlock the editor.</p>
+            <form id="pinForm" class="form-grid">
+                <input type="password" id="pinInput" placeholder="PIN / Password (default: 1234)" required />
+                <div class="ed-actions-row">
+                    <button type="submit" class="ed-btn ed-btn-primary" id="pinSubmitBtn">Unlock</button>
+                    <button type="button" class="ed-btn ed-btn-ghost" id="pinCancelBtn">Cancel</button>
+                </div>
+            </form>
+
+            <!-- v12: GitHub Static Sync (visible only after Admin Password unlock inside #pinModal) -->
+            <div id="ghSyncPanel" class="admin-only" style="margin-top:0.9rem;padding-top:0.85rem;border-top:1px solid var(--border);font-family:system-ui,-apple-system,sans-serif;display:none;">
+                <button id="ghSyncToggle" type="button" style="width:100%;background:#0f172a;color:#38bdf8;border:1px solid rgba(56,189,248,0.45);border-radius:10px;padding:9px 14px;font-size:13px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;">
+                    <span style="width:8px;height:8px;border-radius:50%;background:#10b981;display:inline-block;"></span>
+                    GitHub Sync (v12)
+                </button>
+                <div id="ghSyncDrawer" style="display:none;margin-top:10px;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:12px;padding:12px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                        <strong style="font-size:13px;color:#f8fafc;">GitHub Static Sync</strong>
+                        <button id="ghSyncClose" type="button" style="background:none;border:none;color:#94a3b8;font-size:18px;cursor:pointer;">&times;</button>
+                    </div>
+                    <p style="margin:0 0 8px;font-size:11.5px;color:#94a3b8;line-height:1.45;">
+                        Save နှိပ်ရင် GitHub repo ထဲက <code style="color:#38bdf8;">assets/data/data.json</code> ကို တိုက်ရိုက် commit လုပ်ပါမယ်။ Vercel က auto-deploy လုပ်ပြီး browser history ဖျက်လည်း data ကျန်နေပါမယ်။
+                    </p>
+                    <div style="display:grid;gap:7px;font-size:12px;">
+                        <label style="display:grid;gap:3px;color:#cbd5e1;">Owner
+                            <input id="ghOwner" type="text" value="ywn1781994-tech" style="background:#1e293b;border:1px solid #334155;color:#f8fafc;border-radius:8px;padding:7px 9px;font-size:12px;" />
+                        </label>
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;">
+                            <label style="display:grid;gap:3px;color:#cbd5e1;">Repo
+                                <input id="ghRepo" type="text" value="t1" style="background:#1e293b;border:1px solid #334155;color:#f8fafc;border-radius:8px;padding:7px 9px;font-size:12px;" />
+                            </label>
+                            <label style="display:grid;gap:3px;color:#cbd5e1;">Branch
+                                <input id="ghBranch" type="text" value="main" style="background:#1e293b;border:1px solid #334155;color:#f8fafc;border-radius:8px;padding:7px 9px;font-size:12px;" />
+                            </label>
+                        </div>
+                        <label style="display:grid;gap:3px;color:#cbd5e1;">File Path
+                            <input id="ghPath" type="text" value="assets/data/data.json" style="background:#1e293b;border:1px solid #334155;color:#f8fafc;border-radius:8px;padding:7px 9px;font-size:12px;" />
+                        </label>
+                        <label style="display:grid;gap:3px;color:#cbd5e1;">Fine-grained Token (Contents: R/W)
+                            <input id="ghToken" type="password" placeholder="github_pat_..." style="background:#1e293b;border:1px solid #334155;color:#f8fafc;border-radius:8px;padding:7px 9px;font-size:12px;" />
+                        </label>
+                        <div style="display:flex;gap:7px;margin-top:4px;">
+                            <button id="ghCommitBtn" type="button" style="flex:1;background:#0284c7;color:#fff;border:none;border-radius:8px;padding:8px 10px;font-weight:600;font-size:12px;cursor:pointer;">Commit to GitHub</button>
+                            <button id="ghPullBtn" type="button" style="background:#1e293b;color:#e2e8f0;border:1px solid #475569;border-radius:8px;padding:8px 10px;font-size:12px;cursor:pointer;">Load Live</button>
+                        </div>
+                        <div id="ghSyncStatus" style="font-size:11.5px;color:#94a3b8;min-height:16px;margin-top:2px;"></div>
+                    </div>
+                </div>
+            </div>
+            <form id="changePassModalForm" class="form-grid" style="display:none;margin-top:0.75rem;padding-top:0.85rem;border-top:1px solid var(--border);">
+                <div class="ed-group-title">Change Admin Password / PIN</div>
+                <input type="password" id="modalCurrentPin" placeholder="Current PIN / Password" required />
+                <input type="password" id="modalNewPin" placeholder="New PIN / Password (min 4 chars)" required />
+                <input type="password" id="modalConfirmPin" placeholder="Confirm New PIN / Password" required />
+                <div class="ed-actions-row">
+                    <button type="submit" class="ed-btn ed-btn-primary">Save New Password</button>
+                    <button type="button" class="ed-btn ed-btn-ghost" id="modalResetPinBtn">Reset to 1234</button>
+                </div>
+                <div class="ed-help" id="modalPassStatus">Stored locally in this browser.</div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Easy Editor Drawer -->
+    <div class="ed-drawer-wrap" id="editorDrawer" aria-hidden="true">
+        <div class="ed-drawer">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+                <div>
+                    <div style="font-weight:800;font-size:1.05rem;">Easy Editor</div>
+                    <div class="ed-help" id="autoSaveStatus">• Auto-saved</div>
+                </div>
+                <div class="ed-actions-row">
+                    <button class="ed-btn ed-btn-ghost" id="toggleInlineEditBtn" type="button">Inline Edit</button>
+                    <button class="ed-btn ed-btn-ghost" id="closeEditorBtn" type="button">✕</button>
+                </div>
+            </div>
+
+            <div class="ed-tabs" role="tablist">
+                <button class="ed-tab active" data-ed-tab="personal" type="button">Personal</button>
+                <button class="ed-tab" data-ed-tab="skills" type="button">Skills</button>
+                <button class="ed-tab" data-ed-tab="experience" type="button">Experience</button>
+                <button class="ed-tab" data-ed-tab="certificates" type="button">Certificates</button>
+                <button class="ed-tab" data-ed-tab="projects" type="button">Projects</button>
+                <button class="ed-tab" data-ed-tab="save" type="button">Save / Export</button>
+            </div>
+
+            <div id="editorBody"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/app.js?v=12"></script>
+
+<script src="assets/js/github-sync.js?v=12"></script>
+
+
+<script>
+(function () {
+  const SESSION_KEY = 'ak_admin_session_v1';
+  const PIN_KEY = 'ak_admin_pin_v1';
+
+  function isAdminSessionUnlocked() {
+    return sessionStorage.getItem(SESSION_KEY) === '1';
+  }
+
+  function applyGhSyncIndexGate() {
+    const panel = document.getElementById('ghSyncPanel');
+    const drawer = document.getElementById('ghSyncDrawer');
+    const pinModal = document.getElementById('pinModal');
+    const editorDrawer = document.getElementById('editorDrawer');
+    if (!panel) return;
+
+    const unlocked = isAdminSessionUnlocked();
+    const modalOpen = Boolean(pinModal && pinModal.classList.contains('open'));
+    const editorOpen = Boolean(editorDrawer && editorDrawer.classList.contains('open'));
+
+    if (!unlocked) {
+      panel.style.setProperty('display', 'none', 'important');
+      if (drawer) drawer.style.setProperty('display', 'none', 'important');
+      return;
+    }
+
+    if (editorOpen && !modalOpen) {
+      const editorBody = document.getElementById('editorBody');
+      if (editorBody && !editorBody.contains(panel)) editorBody.prepend(panel);
+      panel.style.setProperty('display', 'block', 'important');
+    } else if (modalOpen) {
+      const passForm = document.getElementById('changePassModalForm');
+      if (passForm && passForm.parentNode && panel.parentNode !== passForm.parentNode) {
+        passForm.parentNode.insertBefore(panel, passForm);
+      }
+      panel.style.setProperty('display', 'block', 'important');
+    } else {
+      panel.style.setProperty('display', 'none', 'important');
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const pinForm = document.getElementById('pinForm');
+    const pinInput = document.getElementById('pinInput');
+    if (pinForm && pinInput) {
+      pinForm.addEventListener('submit', () => {
+        const expected = localStorage.getItem(PIN_KEY) || '1234';
+        if (pinInput.value.trim() === expected) {
+          sessionStorage.setItem(SESSION_KEY, '1');
+          document.body.classList.add('admin-unlocked');
+          setTimeout(applyGhSyncIndexGate, 0);
+        }
+      });
+    }
+
+    ['pinModal', 'editorDrawer'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) {
+        new MutationObserver(applyGhSyncIndexGate).observe(el, {
+          attributes: true,
+          attributeFilter: ['class']
+        });
+      }
+    });
+
+    applyGhSyncIndexGate();
+  });
+})();
+</script>
+
+</body>
+</html>

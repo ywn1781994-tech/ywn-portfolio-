@@ -1,0 +1,119 @@
+{
+  "profile": {
+    "nameEn": "Ye Win Naing",
+    "nameMy": "ရဲဝင်းနိုင်",
+    "roleEn": "Brand & Digital Strategist",
+    "roleMy": "Brand & Digital Strategist",
+    "locationEn": "Yangon, Myanmar",
+    "locationMy": "ရန်ကုန်၊ မြန်မာ",
+    "badgeEn": "Ready for selected projects",
+    "badgeMy": "ရွေးချယ်ထားသော ပရောဂျက်များအတွက် အဆင်သင့်",
+    "bioEn": "I am a Senior Product Designer and Creative Strategist transforming complex ideas into fast web experiences and clear brand systems.",
+    "bioMy": "ရှုပ်ထွေးသော အိုင်ဒီယာများကို မြန်ဆန်သော ဝဘ်အတွေ့အကြုံများနှင့် ရှင်းလင်းသော Brand System များအဖြစ် ပြောင်းလဲပေးနေသူ ဖြစ်ပါသည်။",
+    "email": "hello@yewinnaing.dev",
+    "phone": "+95 9 000 000 000",
+    "viber": "+95 9 000 000 000",
+    "footerEn": "Crafted with bilingual support and local-first editing.",
+    "footerMy": "မြန်မာ-အင်္ဂလိပ် နှစ်ဘာသာဖြင့် အလွယ်တကူ ပြင်ဆင်နိုင်ရန် တည်ဆောက်ထားသည်။",
+    "avatarUrl": "",
+    "stats": {
+      "years": "10+",
+      "projects": "20+",
+      "satisfaction": "98%"
+    }
+  },
+  "skills": [
+    {
+      "titleEn": "Product & UI Systems",
+      "titleMy": "Product & UI Systems",
+      "descEn": "Design tokens, accessible components, and responsive web architecture.",
+      "descMy": "Design token များ၊ အသုံးပြုရလွယ်ကူသော Component များနှင့် Responsive ဝဘ်တည်ဆောက်ပုံ။"
+    },
+    {
+      "titleEn": "Brand Strategy",
+      "titleMy": "Brand Strategy",
+      "descEn": "Visual identity, typography hierarchy, and bilingual storytelling.",
+      "descMy": "Visual identity၊ စာလုံးအချိုးအစားနှင့် နှစ်ဘာသာ ဇာတ်လမ်းတည်ဆောက်မှု။"
+    },
+    {
+      "titleEn": "Frontend Engineering",
+      "titleMy": "Frontend Engineering",
+      "descEn": "Clean HTML/CSS/JS, performance tuning, and offline-ready tools.",
+      "descMy": "သန့်ရှင်းသော HTML/CSS/JS၊ စွမ်းဆောင်ရည်မြှင့်တင်မှုနှင့် Local Tool များ။"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "category": "Web",
+      "titleEn": "Yangon Fintech Portal",
+      "titleMy": "ရန်ကုန် Fintech Portal",
+      "summaryEn": "Bilingual merchant dashboard with instant statement exports.",
+      "summaryMy": "မြန်မာ/အင်္ဂလိပ် နှစ်ဘာသာသုံး Dashboard နှင့် Report ထုတ်ယူစနစ်။",
+      "outcomeEn": "+42% faster onboarding",
+      "outcomeMy": "Onboarding ၄၂% ပိုမြန်လာသည်"
+    },
+    {
+      "id": "p2",
+      "category": "Brand",
+      "titleEn": "Khin Studio Identity",
+      "titleMy": "Khin Studio Identity",
+      "summaryEn": "Editorial brand system and print-ready guidelines.",
+      "summaryMy": "Editorial Brand System နှင့် ပုံနှိပ်လမ်းညွှန်စာအုပ်။",
+      "outcomeEn": "Adopted across 6 markets",
+      "outcomeMy": "ဈေးကွက် ၆ ခုတွင် အသုံးပြုနေသည်"
+    },
+    {
+      "id": "p3",
+      "category": "Tools",
+      "titleEn": "Local CV Builder",
+      "titleMy": "Local CV Builder",
+      "summaryEn": "Zero-backend portfolio editor with ZIP export.",
+      "summaryMy": "Server မလိုဘဲ ZIP ဖြင့် Export ထုတ်နိုင်သော Portfolio Editor။",
+      "outcomeEn": "100% client-side",
+      "outcomeMy": "၁၀၀% Browser ထဲတွင် အလုပ်လုပ်သည်"
+    }
+  ],
+  "experience": [
+    {
+      "period": "2023 — Present",
+      "roleEn": "Lead Product Designer",
+      "roleMy": "Lead Product Designer",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Leading bilingual product design and design systems.",
+      "detailMy": "နှစ်ဘာသာသုံး Product Design နှင့် Design System များကို ဦးဆောင်နေသည်။"
+    },
+    {
+      "period": "2020 — 2023",
+      "roleEn": "Senior UI/UX Engineer",
+      "roleMy": "Senior UI/UX Engineer",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Built responsive web apps and component libraries.",
+      "detailMy": "Responsive ဝဘ်အက်ပ်များနှင့် Component Library များ တည်ဆောက်ခဲ့သည်။"
+    }
+  ],
+  "certificates": [
+    {
+      "nameEn": "Google UX Design Certificate",
+      "nameMy": "Google UX Design Certificate",
+      "issuerEn": "Coursera / Google",
+      "issuerMy": "Coursera / Google",
+      "year": "2024",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    },
+    {
+      "nameEn": "Meta Front-End Developer",
+      "nameMy": "Meta Front-End Developer",
+      "issuerEn": "Meta",
+      "issuerMy": "Meta",
+      "year": "2023",
+      "credentialUrl": "",
+      "imageUrl": "",
+      "imagePath": ""
+    }
+  ]
+}

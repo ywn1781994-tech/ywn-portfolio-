@@ -60,7 +60,68 @@
       "descMy": ""
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "id": "p_1797911424332",
+      "category": "AI Integration & Automation",
+      "titleEn": "Internal AI Helpdesk, RAG Knowledge Base & Workflow Automation Hub",
+      "titleMy": "",
+      "summaryEn": "Designed and deployed an internal AI-powered helpdesk and workflow automation platform using Retrieval-Augmented Generation (RAG), LLM APIs, and webhook orchestration—enabling instant policy/runbook lookup while enforcing strict data privacy and human-in-the-loop guardrails.",
+      "summaryMy": "",
+      "outcomeEn": "",
+      "outcomeMy": ""
+    },
+    {
+      "id": "p_1797911382813",
+      "category": "Virus Solution & Endpoint Protection",
+      "titleEn": "Enterprise Endpoint Protection (EDR), Malware Defense & Incident Response Rollout",
+      "titleMy": "",
+      "summaryEn": "Deployed and managed a centralized Antivirus/EDR platform across enterprise workstations, servers, and VMs—enforcing real-time ransomware protection, USB/web control policies, automated quarantine workflows, and rapid incident remediation playbooks.",
+      "summaryMy": "",
+      "outcomeEn": "",
+      "outcomeMy": ""
+    },
+    {
+      "id": "p_1797911305348",
+      "category": "Virtual Technology",
+      "titleEn": "High-Availability (HA) Virtualization Cluster & Disaster Recovery Platform",
+      "titleMy": "",
+      "summaryEn": "Architected and deployed a dual-node Type 1 hypervisor cluster with shared storage, VLAN-aware virtual networking, live migration, and automated snapshot/DR backups to consolidate physical workloads and guarantee near-zero downtime.",
+      "summaryMy": "",
+      "outcomeEn": "",
+      "outcomeMy": ""
+    },
+    {
+      "id": "p_1797911257300",
+      "category": "ELV",
+      "titleEn": "Integrated Office ELV Systems, Structured Cabling & Physical Security Deployment",
+      "titleMy": "",
+      "summaryEn": "Planned, installed, terminated, and certified an end-to-end ELV infrastructure—including Cat6A/Fiber structured cabling, IP CCTV surveillance, biometric access control, and dressed server racks compliant with EMI separation and safety standards.",
+      "summaryMy": "",
+      "outcomeEn": "",
+      "outcomeMy": ""
+    },
+    {
+      "id": "p_1797911178695",
+      "category": "Network Server",
+      "titleEn": "Segmented Enterprise LAN/WAN, Wi-Fi & Firewall Architecture Deployment",
+      "titleMy": "",
+      "summaryEn": "esigned, deployed, and secured a multi-VLAN enterprise network with core/access switching, high-density Wi-Fi, firewall ACLs, and redundant WAN/VPN failover—backed by proactive SNMP monitoring and packet-level troubleshooting runbooks.",
+      "summaryMy": "",
+      "outcomeEn": "",
+      "outcomeMy": ""
+    },
+    {
+      "id": "p_1797911090329",
+      "category": "System & Hardware",
+      "titleEn": "Enterprise Server Rack Deployment & Hardware Lifecycle Upgrad",
+      "titleMy": "",
+      "summaryEn": "Deployed, configured, and tuned a dual-node enterprise server rack and dedicated RAID storage array—covering BIOS/UEFI hardening, out-of-band BMC/IPMI telemetry, staged firmware updates, and burn-in stress testing for production readiness.",
+      "summaryMy": "",
+      "outcomeEn": "",
+      "outcomeMy": ""
+    }
+  ],
   "experience": [],
   "certificates": [
     {

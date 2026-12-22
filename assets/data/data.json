@@ -122,7 +122,62 @@
       "outcomeMy": ""
     }
   ],
-  "experience": [],
+  "experience": [
+    {
+      "period": "2024 - Present",
+      "roleEn": "AI Integration & Automation",
+      "roleMy": "",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Built citation-backed RAG IT helpdesk pipelines and API-driven automations that reduced repetitive manual lookups while maintaining strict access control and data privacy.",
+      "detailMy": ""
+    },
+    {
+      "period": "2018 - Present",
+      "roleEn": "Virus Solution & Endpoint Protection",
+      "roleMy": "",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Hardened hybrid endpoint fleets through centralized AV/EDR policy enforcement, behavioral malware/ransomware containment, threat log analysis, and rapid host isolation.",
+      "detailMy": ""
+    },
+    {
+      "period": "2015 - Present",
+      "roleEn": "Virtualization Technology & Infrastructure",
+      "roleMy": "",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Consolidated physical workloads into resilient HA hypervisor clusters with isolated vSwitches, resource contention tuning, and tested VM snapshot/off-site DR drills.",
+      "detailMy": ""
+    },
+    {
+      "period": "2015 - Present ",
+      "roleEn": "ELV Installation & Structured Cabling",
+      "roleMy": "",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Delivered turnkey physical-layer installations including copper/fiber termination, rack dressing, IP CCTV & access control integration, and certified continuity/optical testing.",
+      "detailMy": ""
+    },
+    {
+      "period": "2026",
+      "roleEn": "Role",
+      "roleMy": "ရာထူး",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Details",
+      "detailMy": "အသေးစိတ်"
+    },
+    {
+      "period": "2015 - Present",
+      "roleEn": "System & Hardware Engineering",
+      "roleMy": "",
+      "orgEn": "",
+      "orgMy": "",
+      "detailEn": "Executed end-to-end server rack builds, power/thermal budgeting, RAID provisioning, BIOS/BMC firmware lifecycles, and burn-in stress testing prior to production cutover.",
+      "detailMy": ""
+    }
+  ],
   "certificates": [
     {
       "nameEn": "B.Sc (Biochemistry)",
